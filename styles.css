@@ -1068,6 +1068,21 @@ img { max-width: 100%; }
 
 /* Mobile adjustments */
 @media (max-width: 768px) {
+
+   .nav-right {
+    display: none;
+  }
+
+  /* Re-assert the two-column*/
+  .nav-inner {
+    justify-content: space-between;
+  }
+
+  /* hamburger aligns right */
+  .hamburger {
+    margin-left: auto;
+  }
+
   .hero-right {
     order: 2;
     width: 100%;
@@ -1077,3 +1092,5 @@ img { max-width: 100%; }
     height: 130px;
   }
 }
+
+

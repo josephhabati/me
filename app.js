@@ -108,7 +108,7 @@ if (form) {
 
     // Guard: remind user to replace placeholder ID
     if (form.action.includes('YOUR_FORM_ID')) {
-      alert('⚠️  Please replace YOUR_FORM_ID in the form action with your Formspree endpoint.\nSee the setup instructions in the README.');
+      alert('YOUR_FORM_ID.');
       return;
     }
 
@@ -145,7 +145,7 @@ if (form) {
 }
 
 /* =============================================
-   TERMINAL TYPEWRITER (optional subtle effect)
+   TERMINAL TYPEWRITER (subtle effect)
    ============================================= */
 function typewriterEffect(el, text, speed = 60) {
   let i = 0;
